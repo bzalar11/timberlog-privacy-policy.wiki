@@ -15,10 +15,3 @@ This permission allows this application to save timber log reports in the device
 ## MICROPHONE
 Used for permissions that are associated with accessing the user voice from the device.
 This permission allows the user to control this application with voice commands.
-
-# Terms of Service and Policy Privacy
-By using Timberlog application, which is part of the R&D Marketing Project, you are agreeing to following Terms of Service and Policy Privacy. Please read them carefully:
-## Terms of Service 
-https://appsmarketing.online/legal/tos
-## Policy Privacy
-https://appsmarketing.online/legal/policy_privacy
