@@ -1,17 +1,116 @@
-# Privacy-relevant Android permissions requested by application Timberlog
+# Timberlog Privacy Policy
 
-## CAMERA
-Used for permissions that are associated with accessing the camera or capturing images/video from the device.
-This permission allows this application to capture the Barcodes and QR codes in order to tag each timber log within this application.
+**Last updated: 30 August 2026**
 
-## BLUETOOTH
-Used for permissions that are associated with accessing user Bluetooth portable printers.
-This permission allows this application to print application content on the Bluetooth printer.
+Timberlog ("the app") is a timber volume calculator developed by Bojan Zalar.
+The app is designed to work **without a user account** and keeps your data
+**on your device**. This policy explains what data the app accesses, how it is
+used, and what (if anything) leaves your device.
 
-## STORAGE
-Used for permissions that are associated with accessing the storage from the device.
-This permission allows this application to save timber log reports in the device within this application.
+## 1. Data stored only on your device
 
-## MICROPHONE
-Used for permissions that are associated with accessing the user voice from the device.
-This permission allows the user to control this application with voice commands.
+The following data is created by you and stored **locally on your device
+only**. It is never transmitted to the developer or to any third party by the
+app itself:
+
+- timber measurement lists, prices, weights, reports and work statistics;
+- photo measurements (photos of timber piles and the measured diameters);
+- EUDR records: harvesting permits, harvested volumes, parcel locations and
+  geometry (GeoJSON), operator details you enter (name, address, VAT/tax
+  number, EORI number), prepared annual declarations and received EUDR
+  reference numbers.
+
+This data is included in backup files **only when you create them yourself**
+(menu → Save/Load). Uninstalling the app deletes all locally stored data,
+except files you have exported or backed up yourself.
+
+## 2. Location (GPS)
+
+The app can optionally record a **single location point** for a parcel when
+you add a harvesting permit in the EUDR section. Location is read **only when
+you tap "Use my location"**, after an in-app explanation and the standard
+Android permission dialog.
+
+- The coordinates are saved **only inside that permit, on your device**.
+- The app **never sends your location** to the developer or to third parties.
+- Location is not read in the background and not read at any other time.
+- You can instead type coordinates manually or import a GeoJSON file; denying
+  the location permission does not limit any other feature.
+
+## 3. Camera
+
+The camera is used for scanning barcodes/QR codes (for example the QR code on
+a harvesting permit) and for the photo measurement feature. Photos are stored
+locally on your device as described in section 1.
+
+## 4. Microphone
+
+The microphone is used only for optional voice input of measurements. Voice
+input is processed by your device's speech recognition service (typically
+provided by Google), which is subject to that provider's privacy policy. The
+app itself does not store audio recordings.
+
+## 5. Bluetooth
+
+Bluetooth permissions are used only to discover and connect to label/receipt
+printers you choose to print to.
+
+## 6. Sharing and exports you initiate
+
+When you export or share data (reports, Excel files, EUDR declarations,
+GeoJSON files, backups — via e-mail, messaging apps, printing or cloud
+services), the data is handed over to the app **you select**, and its handling
+is governed by that service's privacy policy. The developer does not receive a
+copy.
+
+## 7. Analytics and crash reporting
+
+The app uses **Google Firebase Analytics** and **Firebase Crashlytics** to
+understand which features are used and to fix crashes. This includes anonymous
+usage events (for example "report created"), device model, operating system
+version, app version and coarse country. Analytics events **do not contain**
+your measurements, prices, EUDR data, photos or location coordinates.
+See Google's privacy policy: https://policies.google.com/privacy
+
+## 8. Advertising
+
+The free version of the app shows ads served by **Google AdMob**, with
+mediation partners such as **Meta Audience Network**. Ad providers may use
+your device's advertising ID to show ads (personalised only where you have
+consented). In regions where consent is required (e.g. EEA/UK), the app shows
+a consent dialog, and you can change your choice at any time via
+menu → "Privacy options".
+
+- Google ads policy: https://policies.google.com/technologies/ads
+- Meta Audience Network: https://www.facebook.com/privacy/policy
+
+Purchasing the paid licence removes ads. Payments are processed entirely by
+**Google Play Billing**; the developer never receives your payment card
+details.
+
+## 9. Data retention and deletion
+
+- Data on your device: fully under your control — delete it in the app or by
+  uninstalling.
+- Analytics data: retained by Google Firebase per its standard retention
+  period (currently up to 14 months for user-level data).
+- Crash reports: retained by Firebase Crashlytics for troubleshooting.
+
+## 10. Children
+
+The app is a professional/utility tool and is not directed at children.
+
+## 11. Your rights and contact
+
+Depending on your jurisdiction (e.g. GDPR in the EU), you may have rights to
+access, correct or delete personal data. Because the app stores your content
+only on your device, most of these rights can be exercised directly in the
+app. For anything else, contact:
+
+**Bojan Zalar** — bojan.zalar@gmail.com
+
+## 12. Changes to this policy
+
+Material changes will be published on this page with an updated date at the
+top. Continued use of the app after changes means you accept the updated
+policy.
