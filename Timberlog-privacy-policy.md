@@ -1,6 +1,6 @@
 # Timberlog Privacy Policy
 
-**Last updated: 30 August 2026**
+**Last updated: 20 September 2026**
 
 Timberlog ("the app") is a timber volume calculator developed by Bojan Zalar.
 The app is designed to work **without a user account** and keeps your data
@@ -21,8 +21,16 @@ app itself:
   reference numbers.
 
 This data is included in backup files **only when you create them yourself**
-(menu → Save/Load). Uninstalling the app deletes all locally stored data,
-except files you have exported or backed up yourself.
+(menu → Save/Load) or when you use the **automatic backup** of the EUDR
+section. The automatic backup writes a backup file (lists, settings and EUDR
+records; no photos) into storage **that belongs to you and that you control**:
+on Android a folder you choose once (for example Google Drive, Dropbox or a
+memory card), on iPhone the app's own folder in your iCloud Drive (visible in
+the Files app as iCloud Drive › Timberlog). The file is stored in your account
+with that storage provider under that provider's privacy policy; the developer
+does not receive a copy and has no access to it. Uninstalling the app deletes
+all locally stored data, except files you have exported or backed up yourself
+and automatic backups kept in your own storage.
 
 ## 2. Location (GPS)
 
