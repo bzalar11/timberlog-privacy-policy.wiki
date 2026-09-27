@@ -1,6 +1,6 @@
 # Timberlog Privacy Policy
 
-**Last updated: 20 September 2026**
+**Last updated: 27 September 2026**
 
 Timberlog ("the app") is a timber volume calculator developed by Bojan Zalar.
 The app is designed to work **without a user account** and keeps your data
@@ -10,8 +10,9 @@ used, and what (if anything) leaves your device.
 ## 1. Data stored only on your device
 
 The following data is created by you and stored **locally on your device
-only**. It is never transmitted to the developer or to any third party by the
-app itself:
+only**. It is never transmitted to the developer, and it is not transmitted to
+any third party by the app itself, except for the parcel lookup described in
+section 2:
 
 - timber measurement lists, prices, weights, reports and work statistics;
 - photo measurements (photos of timber piles and the measured diameters);
@@ -36,14 +37,23 @@ and automatic backups kept in your own storage.
 
 The app can optionally record a **single location point** for a parcel when
 you add a harvesting permit in the EUDR section. Location is read **only when
-you tap "Use my location"**, after an in-app explanation and the standard
-Android permission dialog.
+you tap "Use my location" or "Parcel at my location"**, after an in-app
+explanation and the standard Android permission dialog.
 
 - The coordinates are saved **only inside that permit, on your device**.
-- The app **never sends your location** to the developer or to third parties.
+- Apart from the parcel lookup described below, the app **never sends your
+  location** to the developer or to third parties.
 - Location is not read in the background and not read at any other time.
 - You can instead type coordinates manually or import a GeoJSON file; denying
   the location permission does not limit any other feature.
+
+**Parcel lookup (France, Poland).** When you tap "Fetch parcel" or "Parcel at
+my location" in the EUDR section, the app sends only the cadastral reference
+you entered or, for "Parcel at my location", your current location point once,
+over HTTPS, directly from your device to the public cadastre service (IGN API
+Carto in France, GUGiK ULDK in Poland) to retrieve the parcel outline. The
+developer does not receive this data. These services process the request
+under their own terms. Nothing is sent unless you tap the button.
 
 ## 3. Camera
 
