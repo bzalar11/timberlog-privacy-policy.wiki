@@ -1,6 +1,6 @@
 # Timberlog Privacy Policy
 
-**Last updated: 27 September 2026**
+**Last updated: 3 November 2026**
 
 Timberlog ("the app") is a timber volume calculator developed by Bojan Zalar.
 The app is designed to work **without a user account** and keeps your data
@@ -89,6 +89,21 @@ usage events (for example "report created"), device model, operating system
 version, app version and coarse country. Analytics events **do not contain**
 your measurements, prices, EUDR data, photos or location coordinates.
 See Google's privacy policy: https://policies.google.com/privacy
+
+**Optional questions.** The app may ask you, once and always with a "Skip" option,
+what you do (for example forest owner, logger or sawmill) and, after you buy the
+paid licence, what made you choose it. Your answers (the option you pick and, only
+if you choose "Other", a short text you type yourself) are sent with the analytics
+events above, without your name or e-mail address. Please do not type personal
+details into these text fields. Answering is voluntary and does not affect any feature;
+you can change your role later in Settings.
+
+**Conversation invitation.** If you tick "Yes, I'll write to you", the app opens
+your own e-mail app with a pre-filled message to the developer. The message
+contains your app version, the anonymous Firebase app instance ID, your country,
+role and answers, so that the developer can match your conversation with your
+answers. Nothing is sent unless you send that e-mail yourself; the developer
+then receives your e-mail address and uses it only to reply to you.
 
 ## 8. Advertising
 
